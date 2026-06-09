@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The WWW Project</title>
+    <style>
+        /* Base styles and reset */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            background-color: #f8fafc;
+            color: #1e293b;
+            line-height: 1.7;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Hero Header */
+        header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: #fff;
+            padding: 140px 20px;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+        header p {
+            font-size: 1.5rem;
+            opacity: 0.9;
+            max-width: 800px;
+            margin: 0 auto;
+            animation: fadeInUp 1s ease-out forwards;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #0f172a;
+            padding: 15px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 28px;
+            margin: 0 12px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            border-radius: 25px;
+            transition: all 0.3s ease;
+        }
+        nav a:hover {
+            background-color: #3b82f6;
+            transform: translateY(-2px);
+        }
+
+        /* Full-width Container */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        /* Huge Full-Width Section Block */
+        .section-block {
+            background: #fff;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+            padding: 60px;
+            margin-bottom: 60px;
+            border-left: 8px solid #2a5298;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .section-block:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+        }
+
+        /* Section Borders */
+        .section-block.science { border-left-color: #3b82f6; }
+        .section-block.art { border-left-color: #ec4899; }
+        .section-block.education { border-left-color: #f97316; }
+        .section-block.environment { border-left-color: #22c55e; }
+        
+        /* Typography inside blocks */
+        h2 {
+            font-size: 2.8rem;
+            margin-bottom: 30px;
+            color: #0f172a;
+        }
+        h3 {
+            font-size: 1.2rem;
+            color: #475569;
+            margin-top: 30px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 700;
+        }
+        p {
+            color: #334155;
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+        }
+
+        /* Image Wrapper Styling */
+        .image-wrapper {
+            width: 100%;
+            height: 400px;
+            margin: 30px 0;
+            border-radius: 12px;
+            overflow: hidden;
+            background-color: #e2e8f0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #64748b;
+            font-weight: bold;
+        }
+        .image-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Keeps image proportions perfect */
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 50px;
+            background-color: #0f172a;
+            color: #94a3b8;
+            font-size: 1rem;
+        }
+
+        .white {
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>The WWW Project</h1>
+        <p class="white">A global perspective on the fields shaping our lives today and tomorrow.</p>
+    </header>
+
+    <nav>
+        <a href="#science">Science</a>
+        <a href="#art">Art</a>
+        <a href="#education">Education</a>
+        <a href="#environment">Environment</a>
+    </nav>
+
+    <div class="container">
+        
+        <div class="section-block science" id="science">
+            <h2>🔬 Science</h2>
+            
+            <div class="image-wrapper">
+                <img src="science.jpg" alt="Science Image">
+            </div>
+
+            <h3>Our Life Today</h3>
+            <p>Science is everywhere. From the smartphones we use for international calls to the medical discoveries keeping us safe, it solves pressing issues and acts as the driving force behind modern technology.</p>
+            
+            <h3>Our Future</h3>
+            <p>In the future, science will help us explore deep space, responsibly develop artificial intelligence, and cure diseases that are currently untreatable.</p>
+        </div>
+
+        <div class="section-block art" id="art">
+            <h2>🎨 Art</h2>
+            
+            <div class="image-wrapper">
+                <img src="art.jpg" alt="Art Image">
+            </div>
+
+            <h3>Our Life Today</h3>
+            <p>Art allows young people to express their emotions, celebrate cultural diversity, and establish global connections through music, digital design, cinema, and traditional media.</p>
+            
+            <h3>Our Future</h3>
+            <p>In the future, art will merge with virtual reality and digital spaces, completely breaking down boundaries and opening up new opportunities for collaborative storytelling worldwide.</p>
+        </div>
+
+        <div class="section-block education" id="education">
+            <h2>📚 Education</h2>
+            
+            <div class="image-wrapper">
+                <img src="education.jpg" alt="Education Image">
+            </div>
+
+            <h3>Our Life Today</h3>
+            <p>Education is shifting from strict classrooms to accessible online platforms. This allows teenagers across different time zones to master skills at their own pace.</p>
+            
+            <h3>Our Future</h3>
+            <p>Future education will become fully globalized and interactive. Traditional frameworks will disappear, and lifelong learning will be personalized through adaptive technologies.</p>
+        </div>
+
+        <div class="section-block environment" id="environment">
+            <h2>🌱 Environment</h2>
+            
+            <div class="image-wrapper">
+                <img src="environment.jpg" alt="Environment Image">
+            </div>
+
+            <h3>Our Life Today</h3>
+            <p>Environmental protection is our top priority. Today, young people are actively fighting climate change, protecting wildlife, and advocating for an eco-friendly lifestyle.</p>
+            
+            <h3>Our Future</h3>
+            <p>Our future depends on green energy, sustainable cities, and global cooperation to restore ecosystems. The decisions we make now will determine the health of the planet tomorrow.</p>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 The WWW Project. Connecting Youth Voices Worldwide.</p>
+        <p>by danchik, Maksim and Nikita</p>
+    </footer>
+
+    <script>
+        const blocks = document.querySelectorAll('.section-block');
+        
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, { threshold: 0.05 });
+
+        blocks.forEach(block => {
+            block.style.opacity = '0';
+            block.style.transform = 'translateY(50px)';
+            block.style.transition = 'all 0.7s ease-out';
+            observer.observe(block);
+        });
+    </script>
+
+</body>
+</html>
